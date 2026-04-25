@@ -1,0 +1,226 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+position:fixed;
+top:0;
+width:100%;
+background:#020617;
+padding:18px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+.nav-btn{
+background:#22c55e;
+padding:10px 25px;
+border-radius:30px;
+text-decoration:none;
+color:white;
+}
+
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:linear-gradient(135deg,#141e30,#243b55,#2c5364);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.cta-btn{
+margin-top:20px;
+padding:18px 50px;
+border:none;
+border-radius:50px;
+background:linear-gradient(45deg,#ff512f,#dd2476);
+color:white;
+font-size:22px;
+cursor:pointer;
+transition:.4s;
+}
+
+.cta-btn:hover{
+transform:scale(1.1);
+}
+
+
+/* LOGOS */
+
+.logos{
+padding:80px 10%;
+text-align:center;
+}
+
+.logo-row{
+display:flex;
+justify-content:center;
+gap:60px;
+margin-top:40px;
+}
+
+.company{
+background:white;
+color:black;
+padding:30px 60px;
+border-radius:15px;
+font-weight:bold;
+font-size:22px;
+}
+
+
+/* DOMAIN GRID */
+
+.apex{
+padding:80px 10%;
+text-align:center;
+}
+
+.domain-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.domain-card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.3);
+padding:40px;
+border-radius:20px;
+font-size:20px;
+transition:.4s;
+}
+
+.domain-card:hover{
+transform:translateY(-15px);
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+}
+
+
+/* BENEFITS */
+
+.benefits{
+list-style:none;
+margin-top:40px;
+line-height:2;
+font-size:18px;
+}
+
+
+/* GAMING */
+
+.gaming{
+background:linear-gradient(120deg,#ff512f,#dd2476);
+padding:80px 10%;
+text-align:center;
+}
+
+.gaming-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.gaming-card{
+background:white;
+color:black;
+padding:40px;
+border-radius:20px;
+font-weight:bold;
+transition:.4s;
+}
+
+.gaming-card:hover{
+transform:scale(1.08);
+}
+
+.highlight{
+background:#ffe600;
+}
+
+
+/* CERTIFICATE */
+
+.certificate{
+padding:80px 10%;
+text-align:center;
+}
+
+.certificate-box{
+margin-top:30px;
+background:white;
+color:black;
+padding:40px;
+border-radius:20px;
+display:inline-block;
+}
+
+
+/* REGISTER */
+
+.register{
+background:#020617;
+padding:80px 10%;
+text-align:center;
+}
+
+.apply-btn{
+padding:22px 60px;
+font-size:24px;
+border:none;
+border-radius:60px;
+background:linear-gradient(45deg,#00ff87,#60efff);
+cursor:pointer;
+}
+
+
+/* CONTACT */
+
+.contact{
+padding:60px 10%;
+text-align:center;
+}
+
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+padding:18px 30px;
+border-radius:40px;
+font-weight:bold;
+text-decoration:none;
+color:white;
+}
